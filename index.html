@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dra. Alissa PAodian | Reumatologista</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Arial", sans-serif;
+    }
+
+    body {
+        color: #333;
+        line-height: 1.6;
+        background: #fff;
+    }
+
+    header {
+        background: linear-gradient(135deg, #0d6b6f, #4aa6a1);
+        color: white;
+        padding: 80px 10%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    header .texto {
+        max-width: 600px;
+    }
+
+    header h1 {
+        font-size: 42px;
+        margin-bottom: 20px;
+    }
+
+    header p {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+
+    .btn {
+        display: inline-block;
+        background: #ffffff;
+        color: #0d6b6f;
+        padding: 15px 30px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: .3s;
+    }
+
+    .btn:hover {
+        background: #e8ffff;
+    }
+
+    .foto {
+        width: 300px;
+        height: 300px;
+        background: #ddd;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #777;
+        font-size: 18px;
+    }
+
+    section {
+        padding: 70px 10%;
+    }
+
+    .titulo {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .titulo h2 {
+        color: #0d6b6f;
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    .sobre {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .sobre div {
+        flex: 1;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+        gap: 25px;
+    }
+
+    .card {
+        padding: 30px;
+        border-radius: 15px;
+        background: #f5fafa;
+        box-shadow: 0 5px 20px rgba(0,0,0,.08);
+    }
+
+    .card h3 {
+        color:#0d6b6f;
+        margin-bottom:15px;
+    }
+
+    .beneficios {
+        background:#f1f8f8;
+    }
+
+    .depoimentos {
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .depoimento {
+        background:white;
+        padding:25px;
+        border-radius:15px;
+        box-shadow:0 4px 15px rgba(0,0,0,.08);
+    }
+
+    .agendamento {
+        background:#0d6b6f;
+        color:white;
+        text-align:center;
+    }
+
+    form {
+        max-width:500px;
+        margin:30px auto;
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    input, textarea {
+        padding:15px;
+        border:none;
+        border-radius:8px;
+        font-size:16px;
+    }
+
+    button {
+        padding:15px;
+        border:none;
+        border-radius:30px;
+        background:white;
+        color:#0d6b6f;
+        font-weight:bold;
+        cursor:pointer;
+    }
+
+    footer {
+        background:#073d40;
+        color:white;
+        text-align:center;
+        padding:25px;
+    }
+
+    @media(max-width:768px){
+        header, .sobre {
+            flex-direction:column;
+            text-align:center;
+        }
+
+        header h1 {
+            font-size:32px;
+        }
+    }
+
+</style>
+
+</head>
+
+<body>
+
+
+<header>
+
+<div class="texto">
+<h1>Dra. Alissa PAodian</h1>
+
+<p>
+Reumatologista dedicada ao diagnóstico e tratamento das doenças reumáticas,
+com atendimento humanizado e baseado em evidências.
+</p>
+
+<a href="#agendar" class="btn">
+Agendar consulta
+</a>
+
+</div>
+
+
+<div class="foto">
+Foto da Dra. Alissa
+</div>
+
+
+</header>
+
+
+<section>
+
+<div class="titulo">
+<h2>Sobre a Dra. Alissa</h2>
+</div>
+
+<div class="sobre">
+
+<div>
+<p>
+A Dra. Alissa PAodian atua na área de Reumatologia, auxiliando pacientes
+no controle da dor, inflamações e doenças que afetam articulações,
+ossos, músculos e o sistema imunológico.
+</p>
+
+<br>
+
+<p>
+Seu objetivo é oferecer um acompanhamento completo, com escuta cuidadosa,
+diagnóstico preciso e tratamento personalizado para cada paciente.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="beneficios">
+
+<div class="titulo">
+<h2>Especialidades</h2>
+</div>
+
+
+<div class="cards">
+
+<div class="card">
+<h3>Artrite Reumatoide</h3>
+<p>
+Diagnóstico e acompanhamento para controle da inflamação e preservação da qualidade de vida.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Lúpus</h3>
+<p>
+Tratamento individualizado para doenças autoimunes sistêmicas.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Fibromialgia</h3>
+<p>
+Avaliação completa para manejo da dor crônica e melhora funcional.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Doenças Articulares</h3>
+<p>
+Investigação de dores, inchaços e limitações nos movimentos.
+</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<div class="titulo">
+<h2>Por que escolher a Dra. Alissa?</h2>
+</div>
+
+
+<div class="cards">
+
+<div class="card">
+<h3>Atendimento Humanizado</h3>
+<p>
+Cada paciente recebe uma avaliação individualizada e cuidadosa.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Diagnóstico Preciso</h3>
+<p>
+Investigação detalhada para encontrar a melhor abordagem terapêutica.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Acompanhamento Contínuo</h3>
+<p>
+Tratamento focado em resultados e qualidade de vida.
+</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<div class="titulo">
+<h2>O que dizem os pacientes</h2>
+</div>
+
+
+<div class="depoimentos">
+
+<div class="depoimento">
+<p>
+"Excelente atendimento. A Dra. Alissa explica tudo com muita clareza e atenção."
+</p>
+</div>
+
+
+<div class="depoimento">
+<p>
+"Profissional cuidadosa e dedicada. Me senti acolhido durante todo o tratamento."
+</p>
+</div>
+
+
+<div class="depoimento">
+<p>
+"Uma médica que realmente escuta o paciente."
+</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section class="agendamento" id="agendar">
+
+<h2>Agende sua consulta</h2>
+
+<p>
+Cuide da sua saúde com acompanhamento especializado.
+</p>
+
+
+<form>
+
+<input type="text" placeholder="Seu nome">
+
+<input type="tel" placeholder="WhatsApp">
+
+<input type="email" placeholder="Seu e-mail">
+
+<textarea placeholder="Como podemos ajudar?"></textarea>
+
+<button>
+Solicitar atendimento
+</button>
+
+</form>
+
+
+</section>
+
+
+
+<footer>
+
+<p>
+© 2026 Dra. Alissa PAodian - Reumatologia
+</p>
+
+</footer>
+
+
+</body>
+</html>
